@@ -14,7 +14,7 @@ const alumnos = [];
 for (let i=0; i<3; i++){
     alumnos[i] = new Alumno(
         //pedimos al usuario que introduzca los datos del alumno
-prompt("introduce el nomnre del alumno: "),
+prompt("introduce el nombre del alumno: "),
 parseInt(prompt("introduce la edad del alumno: ")),
 parseFloat(prompt("introduce la nota del alumno: "))
 );

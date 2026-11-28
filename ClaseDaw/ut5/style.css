@@ -1,0 +1,75 @@
+body {
+    background-color: bisque;
+    color:black;
+}
+.caja{
+    background-color: rgb(116, 144, 170);
+    color: rgb(83, 63, 63);
+    box-shadow: 0 4px 8px;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px;
+    width: 300px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.caja2{
+    background-color: rgb(116, 144, 170);
+    color: rgb(83, 63, 63);
+    box-shadow: 0 4px 8px;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px;
+    width: 500px;
+}
+
+.caja2 h3{
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+#form{
+    display: flex;
+    gap: 10px;
+}
+
+#textInput{
+    flex: 1;
+    height: 30px;
+    font-size: 18px;
+}
+
+.botones{
+    display: flex;
+    list-style: none;
+    padding: 0;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+}
+
+.botones button{
+    width:150px;
+    height:50px ;
+    font-size:16px ;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px;
+}
+.botones li{
+    margin-bottom: 30px;
+}
+
+#cambioColor{
+    padding: 12px 20px;
+    font-size: 16px;
+    border-radius: 10px;
+}
+
+
+.switchColor{
+    background-color: black;
+    color: aliceblue;
+}

@@ -1,0 +1,51 @@
+
+body{
+    background-color: antiquewhite;
+}
+h2{
+    text-align: center;
+    text-shadow: 0cap 4px 8px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size:xx-large
+}
+#formulario{
+    background-color: rgb(116, 159, 155);
+    padding: 200px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px;
+    width: 800px;
+    margin: 40px auto;
+}
+
+.campo{
+    background-color: rgb(147, 199, 193);
+    padding:16px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.campo label{
+    display: inline-block;
+    width: 90px;
+    font-weight: bold;
+    font-size: large;
+}
+
+.campo input{
+    width: 200px;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.boton{
+    margin-bottom: 16px;
+    text-align: right;
+}
+
+#button{
+    width: 100px;
+    padding: 10px;
+    box-shadow: 0 4px 4px;
+    font-size: large;
+
+} 
